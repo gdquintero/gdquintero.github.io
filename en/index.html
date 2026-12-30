@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://gdquintero.github.io/en/">
   <meta property="og:image" content="https://gdquintero.github.io/assets/foto.jpg">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/style.css?v=2">
+  <link rel="stylesheet" href="../assets/style.css?v=3">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -41,18 +41,31 @@
   </header>
 
   <main id="content">
-    <p class="lead">I develop and analyse numerical optimization algorithms, mainly for nonlinear problems. I have also worked on numerical analysis, computational fluid dynamics and topology optimization.</p>
-    <figure class="beam">
-      <svg viewBox="0 0 300 121" role="img" aria-label="Truss-like structure joining two wall supports to a single load point"><path fill-rule="evenodd" d="M0.0 0.4L212.0 0.5L214.0 1.2L256.0 24.6L297.0 52.8L300.0 55.2L300.6 57.0L300.5 65.0L297.0 68.2L256.0 96.4L214.0 119.8L212.0 120.5L0.0 120.6ZM0.0 13.8L2.1 14.0L11.0 17.0L21.9 22.0L73.3 55.0L77.5 58.0L79.5 60.0L79.5 61.0L78.7 62.0L74.8 65.0L21.9 99.0L11.0 104.0L2.1 107.0L0.0 107.2ZM122.6 9.0L195.0 9.6L201.0 9.8L203.0 10.3L203.5 11.0L203.2 12.0L202.2 14.0L189.4 35.0L184.0 49.5L183.0 51.9L182.0 53.0L177.3 51.0L171.4 47.0L121.7 10.0L122.0 9.3ZM211.2 11.0L212.8 11.0L217.0 13.0L249.2 31.0L249.2 32.0L248.3 33.0L222.0 58.0L221.0 58.3L219.0 57.2L197.7 40.0L195.3 38.0L194.9 37.0L206.0 18.0L211.0 11.1ZM27.0 15.0L30.0 14.6L96.0 16.5L106.0 17.0L111.1 18.0L111.6 19.0L110.0 22.5L92.0 51.0L90.0 53.7L89.0 54.2L77.6 48.0L27.9 16.0ZM119.2 20.0L120.0 19.6L121.0 19.9L125.7 23.0L172.3 58.0L174.1 60.0L174.1 61.0L172.0 63.3L167.5 67.0L124.3 99.0L121.0 101.2L120.0 101.4L119.0 100.8L116.0 97.2L112.0 91.0L97.0 67.2L93.6 61.0L94.0 59.1L98.0 52.2L115.0 25.3L119.0 20.2ZM251.8 33.0L253.0 33.0L256.3 35.0L290.6 59.0L291.5 60.0L291.5 61.0L288.0 64.0L254.8 87.0L253.0 88.0L252.0 88.1L251.0 87.4L223.6 61.0L223.6 60.0L224.4 59.0L251.0 33.6ZM193.2 41.0L194.0 40.4L195.0 40.9L216.0 57.9L218.3 60.0L218.0 61.4L195.0 80.1L194.0 80.6L193.2 80.0L185.9 61.0L185.9 60.0L187.4 57.0L193.0 41.2ZM220.0 63.0L221.0 62.7L223.0 63.9L248.3 88.0L249.2 89.0L249.2 90.0L215.0 109.0L212.0 110.2L211.0 109.9L206.0 103.0L194.9 84.0L195.3 83.0L197.7 81.0L220.0 63.0ZM88.4 67.0L90.0 67.3L92.0 70.0L109.0 96.9L111.3 101.0L111.6 102.0L111.0 103.1L106.0 104.0L96.0 104.5L30.0 106.4L27.0 106.0L29.4 104.0L76.0 74.0L88.0 67.2ZM181.7 68.0L183.0 69.1L189.4 86.0L203.2 109.0L203.5 110.0L203.0 110.7L201.0 111.2L132.0 112.0L122.0 111.7L121.7 111.0L166.0 78.0L175.7 71.0L181.0 68.1Z"/></svg>
-      <figcaption>Cantilever beam computed with topology optimization: it uses only 30% of the available material.</figcaption>
-    </figure>
+    <div class="demo">
+      <p class="lead">I develop and analyse numerical optimization algorithms, mainly for nonlinear problems. I have also worked on numerical analysis, computational fluid dynamics and topology optimization.</p>
+      <div class="stage" data-mode="cantilever">
+        <svg class="still" viewBox="0 0 300 121" aria-hidden="true"><path fill-rule="evenodd" d="M0.0 0.4L212.0 0.5L214.0 1.2L256.0 24.6L297.0 52.8L300.0 55.2L300.6 57.0L300.5 65.0L297.0 68.2L256.0 96.4L214.0 119.8L212.0 120.5L0.0 120.6ZM0.0 13.8L2.1 14.0L11.0 17.0L21.9 22.0L73.3 55.0L77.5 58.0L79.5 60.0L79.5 61.0L78.7 62.0L74.8 65.0L21.9 99.0L11.0 104.0L2.1 107.0L0.0 107.2ZM122.6 9.0L195.0 9.6L201.0 9.8L203.0 10.3L203.5 11.0L203.2 12.0L202.2 14.0L189.4 35.0L184.0 49.5L183.0 51.9L182.0 53.0L177.3 51.0L171.4 47.0L121.7 10.0L122.0 9.3ZM211.2 11.0L212.8 11.0L217.0 13.0L249.2 31.0L249.2 32.0L248.3 33.0L222.0 58.0L221.0 58.3L219.0 57.2L197.7 40.0L195.3 38.0L194.9 37.0L206.0 18.0L211.0 11.1ZM27.0 15.0L30.0 14.6L96.0 16.5L106.0 17.0L111.1 18.0L111.6 19.0L110.0 22.5L92.0 51.0L90.0 53.7L89.0 54.2L77.6 48.0L27.9 16.0ZM119.2 20.0L120.0 19.6L121.0 19.9L125.7 23.0L172.3 58.0L174.1 60.0L174.1 61.0L172.0 63.3L167.5 67.0L124.3 99.0L121.0 101.2L120.0 101.4L119.0 100.8L116.0 97.2L112.0 91.0L97.0 67.2L93.6 61.0L94.0 59.1L98.0 52.2L115.0 25.3L119.0 20.2ZM251.8 33.0L253.0 33.0L256.3 35.0L290.6 59.0L291.5 60.0L291.5 61.0L288.0 64.0L254.8 87.0L253.0 88.0L252.0 88.1L251.0 87.4L223.6 61.0L223.6 60.0L224.4 59.0L251.0 33.6ZM193.2 41.0L194.0 40.4L195.0 40.9L216.0 57.9L218.3 60.0L218.0 61.4L195.0 80.1L194.0 80.6L193.2 80.0L185.9 61.0L185.9 60.0L187.4 57.0L193.0 41.2ZM220.0 63.0L221.0 62.7L223.0 63.9L248.3 88.0L249.2 89.0L249.2 90.0L215.0 109.0L212.0 110.2L211.0 109.9L206.0 103.0L194.9 84.0L195.3 83.0L197.7 81.0L220.0 63.0ZM88.4 67.0L90.0 67.3L92.0 70.0L109.0 96.9L111.3 101.0L111.6 102.0L111.0 103.1L106.0 104.0L96.0 104.5L30.0 106.4L27.0 106.0L29.4 104.0L76.0 74.0L88.0 67.2ZM181.7 68.0L183.0 69.1L189.4 86.0L203.2 109.0L203.5 110.0L203.0 110.7L201.0 111.2L132.0 112.0L122.0 111.7L121.7 111.0L166.0 78.0L175.7 71.0L181.0 68.1Z"/></svg>
+        <canvas role="img" aria-label="Optimal structure for the chosen load"></canvas>
+        <button class="load" type="button" aria-label="Load. Drag it or use the arrow keys to move it"><svg viewBox="0 0 44 56" aria-hidden="true"><path d="M22 54 8 36h9V4h10v32h9z"/></svg></button>
+      </div>
+      <div class="controls">
+        <fieldset>
+          <legend class="vh">Supports</legend>
+          <label><input type="radio" name="mode" value="cantilever" checked autocomplete="off"><span>Cantilever</span></label>
+          <label><input type="radio" name="mode" value="bridge" autocomplete="off"><span>Bridge</span></label>
+        </fieldset>
+        <label class="slider">Material <input type="range" min="20" max="60" step="5" value="35" autocomplete="off"> <output>35 %</output></label>
+        <p class="status" data-step="Iteration" data-done="Design ready"></p>
+      </div>
+      <p class="hint">Drag the arrow to move the load: your browser runs the topology optimization again, live, looking for the stiffest structure with that amount of material.</p>
+    </div>
 
     <section id="research">
       <h2>Research</h2>
       <div>
         <p>In my PhD I studied two problems whose objective function depends on the <em>ordering</em> of a set of values. Order-value optimization (OVO) minimizes the value that takes a given position once they are sorted; low order-value optimization (LOVO) minimizes the sum of the smallest ones.</p>
         <p>One application is fitting models to data with outliers: because the largest errors are left out of the sum, a few bad measurements do not drag the result away.</p>
-        <figure>
+        <figure class="fit">
         <svg viewBox="15 0 450 256" role="img" aria-label="Data with five outliers: the least-squares curve is pulled towards them while the LOVO curve follows the rest of the data">
           <path class="axis" d="M16 8 V250 H464"/>
           <path class="ols" d="M20.5 192.8 L27.9 186.5 L35.4 180.3 L42.8 174.4 L50.2 168.6 L57.7 163.1 L65.1 157.7 L72.6 152.6 L80.0 147.6 L87.5 142.9 L94.9 138.3 L102.3 133.9 L109.8 129.7 L117.2 125.8 L124.7 122.0 L132.1 118.4 L139.5 115.0 L147.0 111.8 L154.4 108.8 L161.9 106.0 L169.3 103.4 L176.7 100.9 L184.2 98.7 L191.6 96.7 L199.1 94.9 L206.5 93.2 L214.0 91.8 L221.4 90.5 L228.8 89.5 L236.3 88.6 L243.7 88.0 L251.2 87.5 L258.6 87.3 L266.0 87.2 L273.5 87.3 L280.9 87.6 L288.4 88.2 L295.8 88.9 L303.3 89.8 L310.7 90.9 L318.1 92.2 L325.6 93.7 L333.0 95.4 L340.5 97.3 L347.9 99.4 L355.3 101.6 L362.8 104.1 L370.2 106.8 L377.7 109.7 L385.1 112.7 L392.5 116.0 L400.0 119.4 L407.4 123.1 L414.9 126.9 L422.3 131.0 L429.8 135.2 L437.2 139.6 L444.6 144.3 L452.1 149.1 L459.5 154.1"/>
@@ -84,8 +97,11 @@
           <circle class="out" cx="433.7" cy="205.8" r="4"/>
           <circle class="in" cx="450.6" cy="56.6" r="4"/>
         </svg>
-          <figcaption>Fitting a parabola to 26 simulated data points, 5 of them outliers (hollow circles).
-            <span class="keys"><span class="key">LOVO</span> <span class="key ols-key">Least squares</span></span></figcaption>
+          <div class="controls">
+            <span class="key">LOVO</span> <span class="key ols-key">Least squares</span>
+            <label class="slider">Points LOVO leaves out <input type="range" min="0" max="10" value="5" autocomplete="off"> <output>5</output></label>
+          </div>
+          <figcaption>Drag any point and see how each curve responds. Hollow circles are the points left out.</figcaption>
         </figure>
         <p>Other areas of work: numerical analysis, computational fluid dynamics, machine learning and neural networks.</p>
       </div>
@@ -159,21 +175,25 @@
       <div>
       <ul class="repos">
         <li>
+          <svg class="thumb" viewBox="0 0 160 96" aria-hidden="true"><path class="t2" d="M10 78C50 34 96 22 150 24"/><circle class="t1" cx="18" cy="71" r="3.5"/><circle class="t1" cx="34" cy="54" r="3.5"/><circle class="t1" cx="52" cy="46" r="3.5"/><circle class="t1" cx="70" cy="33" r="3.5"/><circle class="t1" cx="90" cy="32" r="3.5"/><circle class="t1" cx="112" cy="24" r="3.5"/><circle class="t1" cx="136" cy="27" r="3.5"/><circle class="t3" cx="98" cy="72" r="3.5"/><circle class="t3" cx="118" cy="66" r="3.5"/><circle class="t3" cx="140" cy="76" r="3.5"/></svg>
           <h3><a href="https://github.com/gdquintero/LOVO">LOVO</a></h3>
-          <p>Numerical experiments in low order-value optimization, including model fitting with COVID-19 data.</p>
+          <p>Numerical experiments in low order-value optimization, including model fitting with COVID&#8209;19 data.</p>
           <p class="meta">Fortran, Python</p>
         </li>
         <li>
+          <svg class="thumb" viewBox="0 0 160 96" aria-hidden="true"><rect class="t4" x="12.0" y="78" width="10" height="10"/><rect class="t4" x="27.5" y="74" width="10" height="14"/><rect class="t4" x="43.0" y="69" width="10" height="19"/><rect class="t4" x="58.5" y="63" width="10" height="25"/><rect class="t4" x="74.0" y="56" width="10" height="32"/><rect class="t4" x="89.5" y="49" width="10" height="39"/><rect class="t2f" x="105.0" y="41" width="10" height="47"/><rect class="t4" x="120.5" y="26" width="10" height="62"/><rect class="t4" x="136.0" y="10" width="10" height="78"/></svg>
           <h3><a href="https://github.com/gdquintero/OVO">OVO</a></h3>
           <p>Numerical experiments in order-value optimization and model fitting with outliers.</p>
           <p class="meta">Fortran, Python</p>
         </li>
         <li>
+          <svg class="thumb" viewBox="0 0 160 96" aria-hidden="true"><g class="t2f" transform="translate(12 20) scale(.455)"><path fill-rule="evenodd" d="M0.0 0.4L212.0 0.5L214.0 1.2L256.0 24.6L297.0 52.8L300.0 55.2L300.6 57.0L300.5 65.0L297.0 68.2L256.0 96.4L214.0 119.8L212.0 120.5L0.0 120.6ZM0.0 13.8L2.1 14.0L11.0 17.0L21.9 22.0L73.3 55.0L77.5 58.0L79.5 60.0L79.5 61.0L78.7 62.0L74.8 65.0L21.9 99.0L11.0 104.0L2.1 107.0L0.0 107.2ZM122.6 9.0L195.0 9.6L201.0 9.8L203.0 10.3L203.5 11.0L203.2 12.0L202.2 14.0L189.4 35.0L184.0 49.5L183.0 51.9L182.0 53.0L177.3 51.0L171.4 47.0L121.7 10.0L122.0 9.3ZM211.2 11.0L212.8 11.0L217.0 13.0L249.2 31.0L249.2 32.0L248.3 33.0L222.0 58.0L221.0 58.3L219.0 57.2L197.7 40.0L195.3 38.0L194.9 37.0L206.0 18.0L211.0 11.1ZM27.0 15.0L30.0 14.6L96.0 16.5L106.0 17.0L111.1 18.0L111.6 19.0L110.0 22.5L92.0 51.0L90.0 53.7L89.0 54.2L77.6 48.0L27.9 16.0ZM119.2 20.0L120.0 19.6L121.0 19.9L125.7 23.0L172.3 58.0L174.1 60.0L174.1 61.0L172.0 63.3L167.5 67.0L124.3 99.0L121.0 101.2L120.0 101.4L119.0 100.8L116.0 97.2L112.0 91.0L97.0 67.2L93.6 61.0L94.0 59.1L98.0 52.2L115.0 25.3L119.0 20.2ZM251.8 33.0L253.0 33.0L256.3 35.0L290.6 59.0L291.5 60.0L291.5 61.0L288.0 64.0L254.8 87.0L253.0 88.0L252.0 88.1L251.0 87.4L223.6 61.0L223.6 60.0L224.4 59.0L251.0 33.6ZM193.2 41.0L194.0 40.4L195.0 40.9L216.0 57.9L218.3 60.0L218.0 61.4L195.0 80.1L194.0 80.6L193.2 80.0L185.9 61.0L185.9 60.0L187.4 57.0L193.0 41.2ZM220.0 63.0L221.0 62.7L223.0 63.9L248.3 88.0L249.2 89.0L249.2 90.0L215.0 109.0L212.0 110.2L211.0 109.9L206.0 103.0L194.9 84.0L195.3 83.0L197.7 81.0L220.0 63.0ZM88.4 67.0L90.0 67.3L92.0 70.0L109.0 96.9L111.3 101.0L111.6 102.0L111.0 103.1L106.0 104.0L96.0 104.5L30.0 106.4L27.0 106.0L29.4 104.0L76.0 74.0L88.0 67.2ZM181.7 68.0L183.0 69.1L189.4 86.0L203.2 109.0L203.5 110.0L203.0 110.7L201.0 111.2L132.0 112.0L122.0 111.7L121.7 111.0L166.0 78.0L175.7 71.0L181.0 68.1Z"/></g></svg>
           <h3><a href="https://github.com/gdquintero/topopt3d">topopt3d</a></h3>
           <p>Topology optimization of structures using the finite element method.</p>
           <p class="meta">Python, MATLAB, Fortran</p>
         </li>
         <li>
+          <svg class="thumb" viewBox="0 0 160 96" aria-hidden="true"><text x="12" y="28">fib = [0, 1]</text><text x="12" y="50">for i in range(2, n):</text><text x="24" y="72">fib.append(…)</text></svg>
           <h3><a href="https://github.com/gdquintero/programacion2026-2">programacion2026-2</a></h3>
           <p>Class code for the programming course: conditionals, loops and functions.</p>
           <p class="meta">Python</p>
@@ -185,13 +205,49 @@
 
     <section id="teaching">
       <h2>Teaching</h2>
-      <ul class="entries">
+      <div>
+        <h3 class="sub">Courses I have taught</h3>
+        <dl class="areas">
+          <div>
+            <dt>Calculus</dt>
+            <dd>Calculus I</dd>
+            <dd>Calculus II</dd>
+            <dd>Calculus III</dd>
+            <dd>Integral Calculus</dd>
+            <dd>Vector Calculus</dd>
+            <dd>Complex Variables</dd>
+          </div>
+          <div>
+            <dt>Numerical analysis and equations</dt>
+            <dd>Numerical Analysis II</dd>
+            <dd>Topics in Numerical Analysis</dd>
+            <dd>Partial Differential Equations</dd>
+          </div>
+          <div>
+            <dt>Optimization</dt>
+            <dd>Nonlinear Optimization</dd>
+            <dd>Introduction to Linear Programming</dd>
+            <dd>Algebra and Linear Programming</dd>
+          </div>
+          <div>
+            <dt>Computing and machine learning</dt>
+            <dd>Computer Programming I</dd>
+            <dd>Machine Learning</dd>
+            <dd>Topics in Neural Networks</dd>
+          </div>
+          <div>
+            <dt>Other</dt>
+            <dd>Set Theory</dd>
+            <dd>Business Mathematics I</dd>
+          </div>
+        </dl>
+        <h3 class="sub">Universities</h3>
+        <ul class="entries path">
         <li>
           <span class="year">2024–present</span>
           <div>
             <h3>Universidad del Atlántico</h3>
             <p class="meta">Full-time lecturer (fixed-term), Faculty of Basic Sciences</p>
-            <p>Calculus I, Integral Calculus, Calculus III, Complex Variables, Partial Differential Equations, Numerical Analysis II, Topics in Numerical Analysis, Introduction to Linear Programming, Nonlinear Optimization, Machine Learning, Topics in Neural Networks and Computer Programming I.</p>
           </div>
         </li>
         <li>
@@ -199,7 +255,6 @@
           <div>
             <h3>Universidad del Norte</h3>
             <p class="meta">Adjunct lecturer, Department of Mathematics and Statistics</p>
-            <p>Calculus III.</p>
           </div>
         </li>
         <li>
@@ -207,7 +262,6 @@
           <div>
             <h3>Universidad del Atlántico</h3>
             <p class="meta">Adjunct lecturer, Faculty of Basic Sciences</p>
-            <p>Calculus II, Integral Calculus, Vector Calculus, Set Theory, Numerical Analysis II and Computer Programming I.</p>
           </div>
         </li>
         <li>
@@ -215,7 +269,6 @@
           <div>
             <h3>Universidad Sergio Arboleda</h3>
             <p class="meta">Adjunct lecturer, Prime Business School</p>
-            <p>Business Mathematics I, Algebra and Linear Programming.</p>
           </div>
         </li>
         <li>
@@ -226,11 +279,12 @@
           </div>
         </li>
       </ul>
+      </div>
     </section>
 
     <section id="education">
       <h2>Education</h2>
-      <ul class="entries">
+      <ul class="entries path">
         <li>
           <span class="year">2019–2024</span>
           <div>
@@ -275,5 +329,6 @@
       </div>
     </section>
   </main>
+  <script src="../assets/app.js?v=3"></script>
 </body>
 </html>
