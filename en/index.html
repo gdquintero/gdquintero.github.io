@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gustavo Quintero, applied mathematician</title>
+  <meta name="description" content="Personal page of Gustavo David Quintero Álvarez, PhD in Applied Mathematics (USP) and lecturer at Universidad del Atlántico, Colombia. Nonlinear optimization and numerical analysis.">
+  <link rel="canonical" href="https://gdquintero.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://gdquintero.github.io/">
+  <link rel="alternate" hreflang="en" href="https://gdquintero.github.io/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gustavo Quintero, applied mathematician">
+  <meta property="og:description" content="Personal page of Gustavo David Quintero Álvarez, PhD in Applied Mathematics (USP) and lecturer at Universidad del Atlántico, Colombia. Nonlinear optimization and numerical analysis.">
+  <meta property="og:url" content="https://gdquintero.github.io/en/">
+  <meta property="og:image" content="https://gdquintero.github.io/assets/foto.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <div class="bar">
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="lang"><a href="../" hreflang="es" lang="es">Español</a> <span aria-current="true">English</span></p>
+  </div>
+
+  <header class="intro">
+    <div>
+      <h1>Gustavo Quintero</h1>
+      <p class="role">PhD in Applied Mathematics, lecturer at Universidad del Atlántico, Colombia</p>
+      <p>I develop and analyse numerical optimization algorithms, mainly for nonlinear problems. I have also worked on numerical analysis, computational fluid dynamics and topology optimization.</p>
+    </div>
+    <img src="../assets/foto.jpg" width="480" height="480" alt="Portrait of Gustavo Quintero">
+  </header>
+
+  <main id="content">
+    <section id="research">
+      <h2>Research</h2>
+      <div>
+        <p>In my PhD I studied two problems whose objective function depends on the <em>ordering</em> of a set of values. Order-value optimization (OVO) minimizes the value that takes a given position once they are sorted; low order-value optimization (LOVO) minimizes the sum of the smallest ones.</p>
+        <p>One application is fitting models to data with outliers: because the largest errors are left out of the sum, a few bad measurements do not drag the result away.</p>
+        <figure>
+        <svg viewBox="15 0 450 256" role="img" aria-label="Data with five outliers: the least-squares curve is pulled towards them while the LOVO curve follows the rest of the data">
+          <path class="axis" d="M16 8 V250 H464"/>
+          <path class="ols" d="M20.5 192.8 L27.9 186.5 L35.4 180.3 L42.8 174.4 L50.2 168.6 L57.7 163.1 L65.1 157.7 L72.6 152.6 L80.0 147.6 L87.5 142.9 L94.9 138.3 L102.3 133.9 L109.8 129.7 L117.2 125.8 L124.7 122.0 L132.1 118.4 L139.5 115.0 L147.0 111.8 L154.4 108.8 L161.9 106.0 L169.3 103.4 L176.7 100.9 L184.2 98.7 L191.6 96.7 L199.1 94.9 L206.5 93.2 L214.0 91.8 L221.4 90.5 L228.8 89.5 L236.3 88.6 L243.7 88.0 L251.2 87.5 L258.6 87.3 L266.0 87.2 L273.5 87.3 L280.9 87.6 L288.4 88.2 L295.8 88.9 L303.3 89.8 L310.7 90.9 L318.1 92.2 L325.6 93.7 L333.0 95.4 L340.5 97.3 L347.9 99.4 L355.3 101.6 L362.8 104.1 L370.2 106.8 L377.7 109.7 L385.1 112.7 L392.5 116.0 L400.0 119.4 L407.4 123.1 L414.9 126.9 L422.3 131.0 L429.8 135.2 L437.2 139.6 L444.6 144.3 L452.1 149.1 L459.5 154.1"/>
+          <path class="lovo" d="M20.5 203.5 L27.9 196.6 L35.4 189.8 L42.8 183.2 L50.2 176.7 L57.7 170.4 L65.1 164.2 L72.6 158.2 L80.0 152.4 L87.5 146.7 L94.9 141.2 L102.3 135.8 L109.8 130.6 L117.2 125.5 L124.7 120.6 L132.1 115.8 L139.5 111.2 L147.0 106.7 L154.4 102.4 L161.9 98.3 L169.3 94.3 L176.7 90.5 L184.2 86.8 L191.6 83.3 L199.1 79.9 L206.5 76.7 L214.0 73.6 L221.4 70.7 L228.8 68.0 L236.3 65.4 L243.7 63.0 L251.2 60.7 L258.6 58.6 L266.0 56.6 L273.5 54.8 L280.9 53.1 L288.4 51.6 L295.8 50.3 L303.3 49.1 L310.7 48.0 L318.1 47.1 L325.6 46.4 L333.0 45.8 L340.5 45.4 L347.9 45.1 L355.3 45.0 L362.8 45.1 L370.2 45.3 L377.7 45.6 L385.1 46.1 L392.5 46.8 L400.0 47.6 L407.4 48.6 L414.9 49.7 L422.3 51.0 L429.8 52.4 L437.2 54.0 L444.6 55.8 L452.1 57.7 L459.5 59.7"/>
+          <circle class="in" cx="29.4" cy="193.3" r="4"/>
+          <circle class="in" cx="46.3" cy="175.3" r="4"/>
+          <circle class="in" cx="63.1" cy="167.0" r="4"/>
+          <circle class="in" cx="80.0" cy="160.0" r="4"/>
+          <circle class="in" cx="96.8" cy="142.9" r="4"/>
+          <circle class="in" cx="113.7" cy="136.7" r="4"/>
+          <circle class="in" cx="130.5" cy="114.8" r="4"/>
+          <circle class="in" cx="147.4" cy="91.4" r="4"/>
+          <circle class="in" cx="164.2" cy="100.8" r="4"/>
+          <circle class="in" cx="181.0" cy="93.5" r="4"/>
+          <circle class="in" cx="197.9" cy="74.1" r="4"/>
+          <circle class="in" cx="214.7" cy="68.4" r="4"/>
+          <circle class="in" cx="231.6" cy="64.6" r="4"/>
+          <circle class="in" cx="248.4" cy="69.8" r="4"/>
+          <circle class="in" cx="265.3" cy="55.7" r="4"/>
+          <circle class="in" cx="282.1" cy="44.3" r="4"/>
+          <circle class="out" cx="299.0" cy="194.7" r="4"/>
+          <circle class="in" cx="315.8" cy="50.5" r="4"/>
+          <circle class="out" cx="332.6" cy="209.4" r="4"/>
+          <circle class="in" cx="349.5" cy="56.6" r="4"/>
+          <circle class="out" cx="366.3" cy="191.0" r="4"/>
+          <circle class="in" cx="383.2" cy="46.4" r="4"/>
+          <circle class="out" cx="400.0" cy="220.5" r="4"/>
+          <circle class="in" cx="416.9" cy="44.9" r="4"/>
+          <circle class="out" cx="433.7" cy="205.8" r="4"/>
+          <circle class="in" cx="450.6" cy="56.6" r="4"/>
+        </svg>
+          <figcaption>Fitting a parabola to 26 simulated data points, 5 of them outliers (hollow circles).
+            <span class="keys"><span class="key">LOVO</span> <span class="key ols-key">Least squares</span></span></figcaption>
+        </figure>
+        <p>Other areas of work: numerical analysis, computational fluid dynamics, machine learning and neural networks.</p>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <div>
+      <ul class="entries">
+        <li>
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://doi.org/10.1007/s10898-025-01521-5">A first-order regularized algorithm with complexity properties for the unconstrained and the convexly constrained low order-value optimization problem</a></h3>
+            <p><strong>G. Q. Álvarez</strong>, E. G. Birgin, J. M. Martínez</p>
+            <p class="meta"><em>Journal of Global Optimization</em> 93, 241–261</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://doi.org/10.1080/10556788.2025.2453111">A first-order regularized approach to the order-value optimization problem</a></h3>
+            <p><strong>G. Q. Álvarez</strong>, E. G. Birgin</p>
+            <p class="meta"><em>Optimization Methods and Software</em> 40(3), 650–674</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2020</span>
+          <div>
+            <h3><a href="https://doi.org/10.59254/sbpo-2020-122710">On the Implementation of Regular Triangular and Hexahedral Elements in a Topological Optimization Algorithm</a></h3>
+            <p>L. F. Bueno, T. A. Senne, M. Aguiar, <strong>G. Quintero</strong>, N. de Souza Siqueira</p>
+            <p class="meta">52nd Brazilian Symposium on Operations Research. Published in Portuguese.</p>
+          </div>
+        </li>
+      </ul>
+      <h3 class="sub">Talks and seminars</h3>
+      <ul class="entries">
+        <li>
+          <span class="year">2024</span>
+          <div>
+            <h3>Order-Value Optimization Problem and its Applications in Parameter Fitting Models with Outliers</h3>
+            <p class="meta">International Meeting of Mathematics (EIMAT), Barranquilla, Colombia</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2020</span>
+          <div>
+            <h3>The Order-Value Optimization Problem (OVO)</h3>
+            <p class="meta">Brazilian Seminar on Continuous Optimization, São Paulo</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2019</span>
+          <div>
+            <h3>3D Topological Optimization</h3>
+            <p class="meta">Continuous Optimization Seminar, IME–USP, São Paulo</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2018</span>
+          <div>
+            <h3>Formulation of the Topological Optimization Problem and Finite Element Method Implementation</h3>
+            <p class="meta">Graduate Seminar in Pure and Applied Mathematics, ICT–UNIFESP, São José dos Campos</p>
+          </div>
+        </li>
+      </ul>
+      </div>
+    </section>
+
+    <section id="software">
+      <h2>Software</h2>
+      <div>
+      <ul class="repos">
+        <li>
+          <h3><a href="https://github.com/gdquintero/LOVO">LOVO</a></h3>
+          <p>Numerical experiments in low order-value optimization, including model fitting with COVID-19 data.</p>
+          <p class="meta">Fortran, Python</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/gdquintero/OVO">OVO</a></h3>
+          <p>Numerical experiments in order-value optimization and model fitting with outliers.</p>
+          <p class="meta">Fortran, Python</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/gdquintero/topopt3d">topopt3d</a></h3>
+          <p>Topology optimization of structures using the finite element method.</p>
+          <p class="meta">Python, MATLAB, Fortran</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/gdquintero/programacion2026-2">programacion2026-2</a></h3>
+          <p>Class code for the programming course: conditionals, loops and functions.</p>
+          <p class="meta">Python</p>
+        </li>
+      </ul>
+      <p>I program in Python, Fortran, C, C++, MATLAB and Julia, and work with SQL databases.</p>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul class="entries">
+        <li>
+          <span class="year">2024–present</span>
+          <div>
+            <h3>Universidad del Atlántico</h3>
+            <p class="meta">Full-time lecturer (fixed-term), Faculty of Basic Sciences</p>
+            <p>Calculus I, Integral Calculus, Calculus III, Complex Variables, Partial Differential Equations, Numerical Analysis II, Topics in Numerical Analysis, Introduction to Linear Programming, Nonlinear Optimization, Machine Learning, Topics in Neural Networks and Computer Programming I.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2024–2025</span>
+          <div>
+            <h3>Universidad del Norte</h3>
+            <p class="meta">Adjunct lecturer, Department of Mathematics and Statistics</p>
+            <p>Calculus III.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2023–2024</span>
+          <div>
+            <h3>Universidad del Atlántico</h3>
+            <p class="meta">Adjunct lecturer, Faculty of Basic Sciences</p>
+            <p>Calculus II, Integral Calculus, Vector Calculus, Set Theory, Numerical Analysis II and Computer Programming I.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2023</span>
+          <div>
+            <h3>Universidad Sergio Arboleda</h3>
+            <p class="meta">Adjunct lecturer, Prime Business School</p>
+            <p>Business Mathematics I, Algebra and Linear Programming.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2023</span>
+          <div>
+            <h3>Institución Universitaria de Barranquilla</h3>
+            <p class="meta">Adjunct lecturer, regular programmes</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="entries">
+        <li>
+          <span class="year">2019–2024</span>
+          <div>
+            <h3>PhD in Applied Mathematics</h3>
+            <p class="meta">Universidade de São Paulo (USP), Brazil</p>
+            <p>Thesis: <a href="https://doi.org/10.11606/t.45.2024.tde-17062025-132549"><em>First-order regularized algorithms with complexity properties for order-valued and low-order-valued optimization problems</em></a>. Advisor: Ernesto Julián Goldberg Birgin.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2021–2022</span>
+          <div>
+            <h3>Diploma in Pedagogy</h3>
+            <p class="meta">Fundación Universitaria del Área Andina, Colombia</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2017–2018</span>
+          <div>
+            <h3>MSc in Pure and Applied Mathematics</h3>
+            <p class="meta">Universidade Federal de São Paulo (UNIFESP), Brazil</p>
+            <p>Thesis: <em>Study and Computational Implementation of 3D Topological Optimization Problems</em>. Advisor: Thadeu Alves Senne. Co-advisor: Luís Felipe C. da Rocha Bueno.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2011–2016</span>
+          <div>
+            <h3>BSc in Mathematics</h3>
+            <p class="meta">Universidad del Atlántico, Colombia</p>
+            <p>Thesis: <em>Introduction of a New High-Resolution Upwind TVD/CBC Scheme for Hyperbolic Conservation Laws</em>. Advisor: Miguel António Caro Candezano.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div>
+        <p>Faculty of Basic Sciences, Universidad del Atlántico, Colombia.</p>
+        <p>GitHub: <a href="https://github.com/gdquintero">gdquintero</a></p>
+        <p>I speak Spanish, Portuguese and English.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
